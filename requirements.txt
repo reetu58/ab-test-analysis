@@ -1,0 +1,7 @@
+# Core data + stats stack for the A/B test analysis.
+# Pinned to major versions that are known to work together; loosen if needed.
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
